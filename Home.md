@@ -7,3 +7,4 @@ This project is created for the demonstration purposes at TDS Hackathon 2018. Th
 * DXA Module _(Branch: Thumb-Module)_
 
 * Alchemy Plugin _(Branch: Alchemy-Plugin)_
+[Export Items List Plugin](https://github.com/contacttomukesh/TDS-Hackathon-2018/wiki/Export-Item-List-%7C-Alchemy-Plugin)
