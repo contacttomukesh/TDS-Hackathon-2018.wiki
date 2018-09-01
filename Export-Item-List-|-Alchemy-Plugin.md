@@ -3,6 +3,6 @@ This plugin adds a Ribbon toolbar Button 'Export Item List' to the Dashboard and
 
 # Generating .A4T File
 
-#Installing the Plugin
+# Installing the Plugin
 
 
