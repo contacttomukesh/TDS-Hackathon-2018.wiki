@@ -1,5 +1,5 @@
 # Introduction
-This Alchemy plugin adds a Ribbon toolbar Button 'Export Item List' to the Dashboard and Publishing Queue Views. On clicking the button items in the right panel are exported as a CSV file.
+This a Plugin built with [Alchemy Framework](http://www.alchemywebstore.com/help/for-users/category/introduction/about-a4t) to extend the Tridion GUI. The plugin adds a Ribbon toolbar Button 'Export Item List' to the Dashboard and Publishing Queue Views. On clicking the button items in the right panel are exported as a CSV file.
 
 # Generating .A4T File
 Get the code and build it. This will result in a .A4T file in "bin" folder.
@@ -8,6 +8,6 @@ Get the code and build it. This will result in a .A4T file in "bin" folder.
 Just drag and drop the .a4t file on the Alchemy Page inside Tridion. Once installation finishes, the "Export ItemList" button will be added to Ribbon Toolbar in Tridion GUI.
 
 # Technical Details:
-
+This is a RibbonToolbarExtension type extension and built with the Alchemy version 1.0.1.1.
 
 
