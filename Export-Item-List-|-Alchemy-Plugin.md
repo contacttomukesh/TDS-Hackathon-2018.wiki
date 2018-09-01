@@ -7,6 +7,9 @@ Get the code and build it. This will result in a .A4T file in "bin" folder.
 # Installing the Plugin.
 Just drag and drop the .a4t file on the Alchemy Page inside Tridion. Once installation finishes, the "Export ItemList" button will be added to Ribbon Toolbar in Tridion GUI.
 
+# Using the Plugin
+
+
 # Technical Details:
 This is a RibbonToolbarExtension type extension and built with the Alchemy version 1.0.1.1.
 
