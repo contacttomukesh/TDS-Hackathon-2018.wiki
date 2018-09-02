@@ -8,8 +8,12 @@ Get the code and build it. This will result in a .A4T file in "bin" folder.
 Just drag and drop the .a4t file on the Alchemy Page inside Tridion. Once installation finishes, the "Export ItemList" button will be added to Ribbon Toolbar in Tridion GUI.
 
 # Using the Plugin
+The plugin appears in the ribbon toolbar of the pages below:
+* Dashboard View:
+On the page, a user selects any organizational item in the left panel, in the right panel, there is a list of the items inside that organizational item. By clicking the "Export Items List" button, a CSV file can be downloaded having the list of the items.
+* Search View
 
-
+* Publishing Queue view 
 # Technical Details:
 This is a RibbonToolbarExtension type extension and built with the Alchemy version 1.0.1.1.
 
