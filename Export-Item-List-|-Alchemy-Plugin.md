@@ -10,10 +10,16 @@ Just drag and drop the .a4t file on the Alchemy Page inside Tridion. Once instal
 # Using the Plugin
 The plugin appears in the ribbon toolbar of the pages below:
 * Dashboard View:
-On the page, a user selects any organizational item in the left panel, in the right panel, there is a list of the items inside that organizational item. By clicking the "Export Items List" button, a CSV file can be downloaded having the list of the items.
-* Search View
 
-* Publishing Queue view 
+On the page, a user selects any organizational item in the left panel, in the right panel, there is a list of the items inside that organizational item. By clicking the "Export Items List" button, a CSV file can be downloaded having the list of the items.
+* Search View:
+
+A user can do the advanced search and the resulted list could be exported as CSV file by clicking the "Export Items List" button.
+
+* Publishing Queue view:
+
+On publishing queue page, the list of publishing transaction could be exported by clicking the "Export Item List" button in the ribbon toolbar at the top of the page.
+
 # Technical Details:
 This is a RibbonToolbarExtension type extension and built with the Alchemy version 1.0.1.1.
 
