@@ -11,3 +11,4 @@ To Do.
 There are multiple branches referring to different stages of codebase. It is advised to use master branch codebase as that is the best stable codebase.
 
 ## License
+License is covered under GNU General Public License v3.0.
