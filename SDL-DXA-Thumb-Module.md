@@ -1,9 +1,13 @@
-About
+## About
+This module has functionality to create thumb for any multimedia file.
 
-Support
+## Support
+This module is part of community open-source code. You can download, extend, update the module as per project requirement.
 
-Documentation
+## Documentation
+To Do.
 
-Branches
+## Branches
+There are multiple branches referring to different stages of codebase. It is advised to use master branch codebase as that is the best stable codebase.
 
-License
+## License
