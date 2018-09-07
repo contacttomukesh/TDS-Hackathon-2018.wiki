@@ -22,8 +22,3 @@ This creates a thumbnail icon for a multimedia item based on the URL of the item
 
 The below code reads the path of the multimedia file from MediaFileItem model. Then creates the file and directory if it doesn't exist. This internally uses GhostScript Sharp API to generate the icon
 For More details go to [Blog](https://wordpress.com/post/manishmehmood.wordpress.com/150) posted by Manish Mehmood
-## Branches
-There are multiple branches referring to different stages of codebase. It is advised to use master branch codebase as that is the best stable codebase.
-
-## License
-License is covered under GNU General Public License v3.0.
